@@ -1,0 +1,2 @@
+# Aula1_TecnicasdeDesenvolvimentodeAlg-python
+curso python
